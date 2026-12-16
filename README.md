@@ -8,6 +8,10 @@
   A lightweight, self-contained Rust desktop GUI for generating WinRAR <code>rarreg.key</code> files.
 </p>
 
+<p align="center">
+  Rust port of <a href="https://github.com/bitcookies/winrar-keygen">bitcookies/winrar-keygen</a>
+</p>
+
 ## Download
 
 Get the latest Windows x64 build from the [Releases](https://github.com/sabbirdj/winrar-keygen-rust/releases/latest) page:
@@ -72,8 +76,19 @@ README.md                             This page
 
 More implementation notes are in [`rust-gui/README.md`](rust-gui/README.md).
 
-## Credits and license
+## Credits
 
-The original algorithm research and C++/WPF implementations are from
-[bitcookies/winrar-keygen](https://github.com/bitcookies/winrar-keygen) (MIT License).
-This Rust port is also released under the MIT License.
+This project is a Rust port of **[bitcookies/winrar-keygen](https://github.com/bitcookies/winrar-keygen)**
+by bitcookies and contributors.
+
+- Original algorithm research and write-up: [`README.HOW_DOES_IT_WORK.md`](https://github.com/bitcookies/winrar-keygen/blob/master/README.HOW_DOES_IT_WORK.md)
+- Original C++ CLI implementation and .NET/WPF GUI implementation
+- Application icon from the original repository
+
+All credit for the key generation algorithm and original implementation belongs to the original
+authors. This repository is an independent Rust port and is not affiliated with or endorsed by
+the original project.
+
+## License
+
+MIT License. See the original project's [LICENSE](https://github.com/bitcookies/winrar-keygen/blob/master/LICENSE).

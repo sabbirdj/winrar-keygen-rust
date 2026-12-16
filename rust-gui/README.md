@@ -1,6 +1,8 @@
 # WinRAR Keygen GUI (Rust)
 
-A lightweight Rust port of the Windows GUI (`gui` branch WPF/.NET version) of winrar-keygen.
+A lightweight Rust port of the Windows GUI (`gui` branch, WPF/.NET version) of
+**[bitcookies/winrar-keygen](https://github.com/bitcookies/winrar-keygen)**. All credit for the
+original algorithm research and C++/WPF implementations belongs to the original authors.
 It produces a single self-contained executable of about **4.7 MB** instead of the ~69 MB
 self-contained .NET WPF build (or ~6 MB + .NET 10 Desktop Runtime).
 
